@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>CATEGORIES</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale = 1.0, maximum-scale=1.0, user-scalable=no" />
+        <link type="image/vnd.microsoft.icon" href="images/stitched_icon.ico" rel="stitched icon">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css">
+		<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-slider/6.1.3/css/bootstrap-slider.css" rel="stylesheet" type="text/css" />
+        <link rel="stylesheet" href="css/stitched.css">
+        <link rel="stylesheet" href="css/categories.css">
+
+        <!--[if lte IE 8]>
+        <style type="text/css" media="all">
+        @import url("css/compiled/ie8.css?o6qu32");
+        </style>
+        <![endif]-->
+
+        <!--[if lte IE 7]>
+        <style type="text/css" media="all">
+        @import url("css/compiled/ie7.css?o6qu32");
+        </style>
+        <![endif]-->
+
+        <!--[if lte IE 6]>
+        <style type="text/css" media="all">
+        @import url("css/compiled/ie6.css?o6qu32");
+        </style>
+        <![endif]-->
+
+    </head>
+    <body scroll="no">
+        <section class="header container-fluid">
+            <!-- FIRST MENU START -->
+            <div class="first_menu">
+                <div class="row no-margin">
+                    <div class="hearder-container col-lg-4 col-md-3 col-sm-4 col-xs-5 xxs_width nopad">
+                        <div class="logo-wrap"><a title="stitched_logo" href="index.html"><img src="images/stitched_logo.png" alt="stitched_logo" /></a></div>
+                    </div>
+                    <div class="search-container col-md-4 col-sm-8 col-xs-7 nopad xxs_width product_list">
+                        <div class="row no-margin">
+                            <div class="product_search_container col-xs-3 nopad">
+                                <p>SEARCH</p>
+                            </div>
+                            <div class="lookingFor_container col-xs-9 nopad">
+                                <div class="row no-margin">
+                                    <div class="col-md-12 col-sm-10 col-xs-11 nopad">
+                                        <input type="text" id="replacable_text">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="login_container col-lg-4 col-md-5 col-xs-12 nopad">
+                        <ul class="login_menu_list">
+                            <li class="favorites_list_element"><a href="#"><img src="images/heart.png" alt="favorites_logo" /><span>: 0</span></a></li>
+                            <li class="favorites_list_element carts_list_element"><a href="#"><span class="menu_icons"><i class="fas fa-shopping-cart cart_logo"></i></span><span>: 0</span></a>
+                                <div id="cart_absolute_container">
+                                    <div class="col-xs-12 nopad cart_relative_container">
+                                        <div class="row no-margin parent">
+                                            <div class="col-xs-12 nopad cart_content_container">
+                                                <div class="cart_close_but">X</div>
+                                                <div class="row no-margin">
+                                                    <div class="col-xs-12 nopad item_in_cart_container">
+                                                        <div class="row no-margin item_in_cart_row">
+                                                            <div class="col-xs-4 nopad">
+                                                                <img class="product_in_cart_img" src="images/product_cart_thumb.jpg" alt="product_cart_thumb" />
+                                                                <p class="product_in_cart_title">DRESS<p>
+                                                                <p class="product_in_cart_sub_titile">BLACK POINTED<p>
+                                                            </div>
+                                                            <div class="col-xs-4 nopad">
+                                                                <div class="input-group_container centered_input_groupe_container">
+                                                                    <div class="input-group">
+                                                                        <span class="input-group-btn">
+                                                                            <button type="button" class="btn btn-default btn-number special_case" disabled="disabled" data-type="minus" data-field="quant[1]">
+                                                                                <span class="glyphicon glyphicon-chevron-left_cart"></span>
+                                                                            </button>
+                                                                        </span>
+                                                                        <input type="text" name="quant[1]" class="form-control input-number snippet_product font_normal" value="10" min="1" max="1000">
+                                                                        <span class="input-group-btn">
+                                                                            <button type="button" class="btn btn-default btn-number special_case" data-type="plus" data-field="quant[1]">
+                                                                                <span class="glyphicon glyphicon-chevron-right_cart"></span>
+                                                                            </button>
+                                                                        </span>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="col-xs-4 nopad">
+                                                                <p class="product_in_cart_price">75,000 LL<p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-xs-12 nopad item_in_cart_container">
+                                                        <div class="row no-margin item_in_cart_row">
+                                                            <div class="col-xs-4 nopad">
+                                                                <img class="product_in_cart_img" src="images/product_cart_thumb.jpg" alt="product_cart_thumb" />
+                                                                <p class="product_in_cart_title">DRESS<p>
+                                                                <p class="product_in_cart_sub_titile">BLACK POINTED<p>
+                                                            </div>
+                                                            <div class="col-xs-4 nopad">
+                                                                <div class="input-group_container centered_input_groupe_container">
+                                                                    <div class="input-group">
+                                                                        <span class="input-group-btn">
+                                                                            <button type="button" class="btn btn-default btn-number special_case" disabled="disabled" data-type="minus" data-field="quant[1]">
+                                                                                <span class="glyphicon glyphicon-chevron-left_cart"></span>
+                                                                            </button>
+                                                                        </span>
+                                                                        <input type="text" name="quant[1]" class="form-control input-number snippet_product font_normal" value="10" min="1" max="1000">
+                                                                        <span class="input-group-btn">
+                                                                            <button type="button" class="btn btn-default btn-number special_case" data-type="plus" data-field="quant[1]">
+                                                                                <span class="glyphicon glyphicon-chevron-right_cart"></span>
+                                                                            </button>
+                                                                        </span>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="col-xs-4 nopad">
+                                                                <p class="product_in_cart_price">75,000 LL<p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-xs-12 nopad item_in_cart_checkout_container">
+                                                        <p class="product_in_cart_total_price"><span class="product_in_cart_total_price_t">TOTAL</span><span>=  150,000 LL</span><p>
+                                                    </div>
+                                                    <div class="col-xs-12 nopad item_in_cart_checkout_container">
+                                                        <a href="#" class="vc">VIEW CART</a>
+                                                    </div>
+                                                    <div class="col-xs-12 nopad item_in_cart_checkout_container nob">
+                                                        <a href="#" class="vc">CHECK OUT</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="favorites_list_element"><span><a href="#">Log-in</a></span><span>/</span><span><a href="#">Sign up</a></span></li>
+                            <li class="login_list_element"><span class="active_language"><a href="#">EN</a></span><span class="lang_separator">|</span><span><a href="#">AR</a></span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!-- FIRST MENU END -->
+            <!-- =========================================================================-->
+
+            <!-- SCND MENU START-->
+            <nav class="navbar navbar-default">
+                <div class="container-fluid">
+                    <div class="navbar-header">
+                        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>                        
+                        </button>
+                    </div>
+                    <div class="collapse navbar-collapse" id="myNavbar">
+                        <ul class="scnd_menu_list">
+                            <li><a id="about" href="#">ABOUT</a>
+                                <div id="cont_about" class="mobilemenucontent">
+                                    <p class="about_menu_list_text">Stitched was founded by three ladies, each with a different style, personality 
+                                        and taste. They decided to share their differences and gather them under 
+                                        one roof. However, they had the same vision: A solid commitment to cater 
+                                        high quality, yet affordable & unique pieces.<br/><br/>
+                                        Raised in a small community, they believed Beirut city needed a fashionable 
+                                        twist, a concept store with exclusive pieces. We all know how annoying it is 
+                                        to be seen at the same place with someone else wearing the same outfit! 
+                                        Shopping to women is both therapeutic & pleasurable. This is why “stitched” 
+                                        stitches you back together if you are down, heartbroken, awake on the 
+                                        wrong side of the bed, and most importantly, want to be a head turner. 
+                                        You’ve Been Stitched <br/><br/>
+                                        Founders<br/>
+                                        Tamara Kalaawi<br/>
+                                        Tara Assouad<br/>
+                                        Annouchka Chamassian
+                                    </p>
+                                </div>
+                            </li>
+                            <li><a id="accessories" href="#">ACCESSORIES</a>
+                                <div id="cont_accessories" class="mobilemenucontent">
+                                    <a class="insidetabmobilelink" href="#">ALL ACCESSORIES</a>
+                                    <a class="insidetabmobilelink"  href="#">JEWELRY</a>
+                                    <a class="insidetabmobilelink"  href="#">SUNGLASSES</a>
+                                </div>
+                            </li>
+                            <li><a id="clothing" href="#">CLOTHING</a>
+                                <div id="cont_clothing" class="mobilemenucontent">
+                                    <a class="insidetabmobilelink" href="#">ALL CLOTHING</a>
+                                    <a class="insidetabmobilelink"  href="#">ACTIVE WEAR</a>
+                                    <a class="insidetabmobilelink"  href="#">DENIM</a>
+                                    <a class="insidetabmobilelink"  href="#">DRESSES</a>
+                                    <a class="insidetabmobilelink"  href="#">JACKETS</a>
+                                    <a class="insidetabmobilelink"  href="#">PANTS</a>
+                                    <a class="insidetabmobilelink"  href="#">SHORTS</a>
+                                    <a class="insidetabmobilelink"  href="#">SKIRTS</a>
+                                    <a class="insidetabmobilelink"  href="#">SWIMWEAR</a>
+                                    <a class="insidetabmobilelink"  href="#">SWEATERS</a>
+                                    <a class="insidetabmobilelink"  href="#">TOPS</a>
+                                </div>
+                            </li>
+                            <li><a id="featuredshop" href="#">FEATURED SHOP</a>
+                                <div id="cont_featuredshop" class="mobilemenucontent">
+                                    <a class="insidetabmobilelink" href="#">MEET YOUR MATCH</a>
+                                    <a class="insidetabmobilelink"  href="#">HERE COMES THE BRIDE</a>
+                                    <a class="insidetabmobilelink"  href="#">BE YOUR OWN BOSS</a>
+                                    <a class="insidetabmobilelink"  href="#">VACATION-READY</a>
+                                </div>
+                            </li>
+                            <li><a id="new" href="#">NEW</a>
+                                <div id="cont_new" class="mobilemenucontent">
+                                    <a class="insidetabmobilelink" href="#">ALL CLOTHING</a>
+                                    <a class="insidetabmobilelink"  href="#">ACTIVE WEAR</a>
+                                    <a class="insidetabmobilelink"  href="#">DENIM</a>
+                                    <a class="insidetabmobilelink"  href="#">DRESSES</a>
+                                    <a class="insidetabmobilelink"  href="#">JACKETS</a>
+                                    <a class="insidetabmobilelink"  href="#">PANTS</a>
+                                    <a class="insidetabmobilelink"  href="#">SHORTS</a>
+                                    <a class="insidetabmobilelink"  href="#">SKIRTS</a>
+                                    <a class="insidetabmobilelink"  href="#">SWIMWEAR</a>
+                                    <a class="insidetabmobilelink"  href="#">SWEATERS</a>
+                                    <a class="insidetabmobilelink"  href="#">TOPS</a>
+                                </div>
+                            </li>
+                            <li><a id="sale" href="#">SALE</a>
+                                <div id="cont_sale" class="mobilemenucontent">
+                                    <a class="insidetabmobilelink" href="#">ALL CLOTHING</a>
+                                    <a class="insidetabmobilelink"  href="#">ACTIVE WEAR</a>
+                                    <a class="insidetabmobilelink"  href="#">DENIM</a>
+                                    <a class="insidetabmobilelink"  href="#">DRESSES</a>
+                                    <a class="insidetabmobilelink"  href="#">JACKETS</a>
+                                    <a class="insidetabmobilelink"  href="#">PANTS</a>
+                                    <a class="insidetabmobilelink"  href="#">SHORTS</a>
+                                    <a class="insidetabmobilelink"  href="#">SKIRTS</a>
+                                    <a class="insidetabmobilelink"  href="#">SWIMWEAR</a>
+                                    <a class="insidetabmobilelink"  href="#">SWEATERS</a>
+                                    <a class="insidetabmobilelink"  href="#">TOPS</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+            <!-- SCND MENU END  -->
+            <!-- ========================================================================= -->
+        </section>
+        <!-- CATEGORIES PAGE START  -->
+        <section class="categories_page_container container-fluid">
+            <div class="row no-margin">
+                <!-- CONTENT MENU START  -->
+                <div class="col-xs-12 nopad">
+                    <div class="row no-margin hidden-xs">
+                        <div class="col-xs-12 nopad black_absolute_menu"> 
+                            <div id="sub_about" class="contentmenu">
+                                <div class="row no-margin">
+                                    <div class="col-md-8 col-sm-10 nopad">
+                                        <div class="about_pad">
+                                            <p class="about_menu_list_text">Stitched was founded by three ladies, each with a different style, personality 
+                                                and taste. They decided to share their differences and gather them under 
+                                                one roof. However, they had the same vision: A solid commitment to cater 
+                                                high quality, yet affordable & unique pieces.<br/><br/>
+                                                Raised in a small community, they believed Beirut city needed a fashionable 
+                                                twist, a concept store with exclusive pieces. We all know how annoying it is 
+                                                to be seen at the same place with someone else wearing the same outfit! 
+                                                Shopping to women is both therapeutic & pleasurable. This is why “stitched” 
+                                                stitches you back together if you are down, heartbroken, awake on the 
+                                                wrong side of the bed, and most importantly, want to be a head turner. 
+                                                You’ve Been Stitched <br/><br/>
+                                                Founders<br/>
+                                                Tamara Kalaawi<br/>
+                                                Tara Assouad<br/>
+                                                Annouchka Chamassian
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="sub_accessories" class="contentmenu">
+                                <div class="row no-margin">
+                                    <div class="col-xs-10 col-xs-push-2">
+                                        <h2 class="menu_list_title">accessories</h2>
+                                        <div class="row">
+                                            <ul class="col-lg-2 col-md-3 col-sm-4 col-xs-6 menu_list_ul">
+                                                <li><a href="#">ALL ACCESSORIES</a></li>
+                                                <li><a href="#">JEWELRY</a></li>
+                                                <li><a href="#">SUNGLASSES</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="sub_clothing" class="contentmenu">
+                                <div class="row no-margin">
+                                    <div class="col-xs-10 col-xs-push-2">
+                                        <h2 class="menu_list_title">clothing</h2>
+                                        <div class="row">
+                                            <ul class="col-lg-2 col-md-3 col-sm-4 col-xs-6 menu_list_ul">
+                                                <li><a href="#">ALL CLOTHING</a></li>
+                                                <li><a href="#">ACTIVE WEAR</a></li>
+                                                <li><a href="#">DENIM</a></li>
+                                                <li><a href="#">DRESSES</a></li>
+                                                <li><a href="#">JACKETS</a></li>
+                                                <li><a href="#">PANTS</a></li>
+                                                <li><a href="#">SHORTS</a></li>
+                                            </ul>
+                                            <ul class="col-lg-2 col-md-3 col-sm-4 col-xs-6 menu_list_ul">
+                                                <li><a href="#">SKIRTS</a></li>
+                                                <li><a href="#">SWIMWEAR</a></li>
+                                                <li><a href="#">SWEATERS</a></li>
+                                                <li><a href="#">TOPS</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="sub_featuredshop" class="contentmenu">
+                                <div class="row no-margin">
+                                    <div class="col-xs-10 col-xs-push-2">
+                                        <h2 class="menu_list_title">featuredshop</h2>
+                                        <div class="row">
+                                            <ul class="col-lg-2 col-md-3 col-sm-4 col-xs-6 menu_list_ul">
+                                                <li><a href="#">MEET YOUR MATCH</a></li>
+                                                <li><a href="#">HERE COMES THE BRIDE</a></li>
+                                                <li><a href="#">BE YOUR OWN BOSS</a></li>
+                                                <li><a href="#">VACATION-READY</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="sub_new" class="contentmenu">
+                                <div class="row no-margin">
+                                    <div class="col-xs-10 col-xs-push-2">
+                                        <h2 class="menu_list_title">new</h2>
+                                        <div class="row">
+                                            <ul class="col-lg-2 col-md-3 col-sm-4 col-xs-6 menu_list_ul">
+                                                <li><a href="#">ALL CLOTHING</a></li>
+                                                <li><a href="#">ACTIVE WEAR</a></li>
+                                                <li><a href="#">DENIM</a></li>
+                                                <li><a href="#">DRESSES</a></li>
+                                                <li><a href="#">JACKETS</a></li>
+                                                <li><a href="#">PANTS</a></li>
+                                                <li><a href="#">SHORTS</a></li>
+                                            </ul>
+                                            <ul class="col-lg-2 col-md-3 col-sm-4 col-xs-6 menu_list_ul">
+                                                <li><a href="#">SKIRTS</a></li>
+                                                <li><a href="#">SWIMWEAR</a></li>
+                                                <li><a href="#">SWEATERS</a></li>
+                                                <li><a href="#">TOPS</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="sub_sale" class="contentmenu">
+                                <div class="row no-margin">
+                                    <div class="col-xs-10 col-xs-push-2">
+                                        <h2 class="menu_list_title">sale</h2>
+                                        <div class="row">
+                                            <ul class="col-lg-2 col-md-3 col-sm-4 col-xs-6 menu_list_ul">
+                                                <li><a href="#">ALL CLOTHING</a></li>
+                                                <li><a href="#">ACTIVE WEAR</a></li>
+                                                <li><a href="#">DENIM</a></li>
+                                                <li><a href="#">DRESSES</a></li>
+                                                <li><a href="#">JACKETS</a></li>
+                                                <li><a href="#">PANTS</a></li>
+                                                <li><a href="#">SHORTS</a></li>
+                                            </ul>
+                                            <ul class="col-lg-2 col-md-3 col-sm-4 col-xs-6 menu_list_ul">
+                                                <li><a href="#">SKIRTS</a></li>
+                                                <li><a href="#">SWIMWEAR</a></li>
+                                                <li><a href="#">SWEATERS</a></li>
+                                                <li><a href="#">TOPS</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- CONTENT MENU END  -->
+                <div class="col-xs-12 nopad">
+					<div class="row no-margin margin_top_20">
+						<div class="col-xs-12 nopad">
+							<div class="sortby_select_container">
+								<div class="custom-select">
+								  <select>
+									<option value="0">SORT BY</option>
+									<option value="1">OUR PICKS</option>
+									<option value="2">NEW ARRIVALS</option>
+								  </select>
+								</div>
+							</div>
+						</div>
+                        <div class="col-lg-3 col-md-4 col-xs-12 hidden-sm hidden-xs">
+							<div class="row no-margin padding_left_15">
+                                <div class="col-xs-12 nopad">
+									<p class="menu_left_titles clothing">CLOTHING</p>
+									<div class="hidden_divs subcat_clothing">
+										<p class="cat_text">JUMPSUITS</p>
+									</div>
+									<p class="menu_left_titles dresses">DRESSES</p>
+										<div class="hidden_divs subcat_dresses">
+											<p class="cat_text">Black</p>
+											<p class="cat_text">Bohemian</p>
+											<p class="cat_text">Cocktail </p>
+											<p class="cat_text">Cut-Out</p>
+											<p class="cat_text">Denim</p>
+											<p class="cat_text">Floral</p>
+											<p class="cat_text">Gingham</p>
+										</div>
+									<p class="menu_left_titles">JACKETS</p>
+									<p class="menu_left_titles">TOPS</p>
+									<p class="menu_left_titles">PANTS</p>
+									<p class="menu_left_titles">JEANS</p>
+									<p class="menu_left_titles">SKIRTS</p>
+									<p class="menu_left_titles">SHORTS</p>
+									<p class="menu_left_titles">SWIM </p>
+								</div>
+								<div class="col-xs-12 nopad margin_top_20">
+									<p class="menu_left_title_bold accessories">ACCESSORIES</p>
+									<div class="hidden_divs subcat_accessories">
+										<div class="row no-margin">
+											<div class="col-xs-12 nopad margin_top_30">
+												<p class="menu_left_title_bold accessories">FILTERS</p>
+											</div>
+											<div class="col-xs-12 nopad">
+												<div class="row no-margin">
+													<div class="col-xs-12 nopad margin_top_20">
+														<p class="menu_left_title_normal">SIZE</p>
+													</div>
+													<div class="col-xs-12 nopad">
+														<div class="row no-margin">
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">XS</span>
+																	<input id="Radio6" name="Radios" type="radio" value="Option 6">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>	
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">S</span>
+																	<input id="Radio7" name="Radios" type="radio" value="Option 7">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">M</span>
+																	<input id="Radio8" name="Radios" type="radio" value="Option 8">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">L</span>
+																	<input id="Radio9" name="Radios" type="radio" value="Option 9">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">XL</span>
+																	<input id="Radio10" name="Radios" type="radio" value="Option 10">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>
+														</div>	
+													</div>
+												</div>
+											</div>
+											<div class="col-xs-12 nopad">
+												<div class="row no-margin">
+													<div class="col-xs-12 nopad margin_top_20">
+														<p class="menu_left_title_normal">COLOR</p>
+													</div>
+													<div class="col-xs-12 nopad">
+														<div class="row no-margin">
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">BEIGE</span>
+																	<input id="Radio11" name="Radios" type="radio" value="Option 11">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>	
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">BLACK</span>
+																	<input id="Radio12" name="Radios" type="radio" value="Option 12">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">BLUE</span>
+																	<input id="Radio13" name="Radios" type="radio" value="Option 13">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>
+															<div class="col-xs-12 nopad vm_hidden color_vm_hidden">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">RED</span>
+																	<input id="Radio13" name="Radios" type="radio" value="Option 13">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>
+															<div class="col-xs-12 nopad">
+																<p class="viewmore colorvmmore">+ VIEW MORE</p>
+																<p class="viewmore colorvmless viewless">+ VIEW Less</p>
+															</div>
+														</div>	
+													</div>
+												</div>
+											</div>
+											<div class="col-xs-12 nopad">
+												<div class="row no-margin">
+													<div class="col-xs-12 nopad margin_top_20">
+														<p class="menu_left_title_normal">CHARACTERISTICS</p>
+													</div>
+													<div class="col-xs-12 nopad">
+														<div class="row no-margin">
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">BELT </span>
+																	<input id="Radio11" name="Radios" type="radio" value="Option 11">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>	
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">BLACK</span>
+																	<input id="Radio12" name="Radios" type="radio" value="Option 12">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">BLOUSE </span>
+																	<input id="Radio13" name="Radios" type="radio" value="Option 13">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>
+															<div class="col-xs-12 nopad vm_hidden char_vm_hidden">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">BELT</span>
+																	<input id="Radio13" name="Radios" type="radio" value="Option 13">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>
+															<div class="col-xs-12 nopad">
+																<p class="viewmore charvmmore">+ VIEW MORE</p>
+																<p class="viewmore charvless viewless">+ VIEW Less</p>
+															</div>
+														</div>	
+													</div>
+												</div>
+											</div>
+											<div class="col-xs-12 nopad">
+												<div class="row no-margin">
+													<div class="col-xs-12 nopad margin_top_20">
+														<p class="menu_left_title_normal">PRICES</p>
+													</div>
+													<div class="col-xs-12 nopad">
+														<div class="row no-margin">
+															<div class="col-xs-9 nopad slider_btw_values">
+																<span id="mnop_123" class="low">0$</span>
+																<span id="qrst_456" class="high">$500</span>
+																<input id="budgetslider" class="budgetslider" data-value="price" type="text"/>
+															</div>
+														</div>	
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-lg-9 col-md-8 col-xs-12">
+							<div class="row">
+								<div class="col-xs-6 margin_bottom_15">
+									<a href="#"><img class="w_100" src="images/swiper_slide_1.jpg" alt="swiper_slide_1" /></a>
+									<p class="cat_under_img_text">white pointed dress<br/>75,000 LL</p>
+								</div>
+								<div class="col-xs-6 margin_bottom_15">
+									<a href="#"><img class="w_100" src="images/swiper_slide_1.jpg" alt="swiper_slide_1" /></a>
+									<p class="cat_under_img_text">white pointed dress<br/>75,000 LL</p>
+								</div>
+								<div class="col-xs-6 margin_bottom_15">
+									<a href="#"><img class="w_100" src="images/swiper_slide_1.jpg" alt="swiper_slide_1" /></a>
+									<p class="cat_under_img_text">white pointed dress<br/>75,000 LL</p>
+								</div>
+								<div class="col-xs-6 margin_bottom_15">
+									<a href="#"><img class="w_100" src="images/swiper_slide_1.jpg" alt="swiper_slide_1" /></a>
+									<p class="cat_under_img_text">white pointed dress<br/>75,000 LL</p>
+								</div>
+							</div>
+						
+						
+						
+						
+						
+						
+						
+						
+						</div>
+						<nav class="navbar navbar-default navbar-fixed-bottom stitched-bottom-nav visible-sm visible-xs">
+                        <div class="container-fluid nopad filters-group">
+                            <!-- Brand and toggle get grouped for better mobile display -->
+                            <div class="navbar-header">
+                                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bottomNavBar">
+                                    Filters
+                                </button>
+                            </div>
+                            <!-- Collect the nav links, forms, and other content for toggling -->
+                            <div class="collapse navbar-collapse filter-options" id="bottomNavBar">
+                                <div class="row no-margin padding_left_15">
+                                <div class="col-xs-12 nopad">
+									<p class="menu_left_titles clothing">CLOTHING</p>
+									<div class="hidden_divs subcat_clothing">
+										<p class="cat_text">JUMPSUITS</p>
+									</div>
+									<p class="menu_left_titles dresses">DRESSES</p>
+										<div class="hidden_divs subcat_dresses">
+											<p class="cat_text">Black</p>
+											<p class="cat_text">Bohemian</p>
+											<p class="cat_text">Cocktail </p>
+											<p class="cat_text">Cut-Out</p>
+											<p class="cat_text">Denim</p>
+											<p class="cat_text">Floral</p>
+											<p class="cat_text">Gingham</p>
+										</div>
+									<p class="menu_left_titles">JACKETS</p>
+									<p class="menu_left_titles">TOPS</p>
+									<p class="menu_left_titles">PANTS</p>
+									<p class="menu_left_titles">JEANS</p>
+									<p class="menu_left_titles">SKIRTS</p>
+									<p class="menu_left_titles">SHORTS</p>
+									<p class="menu_left_titles">SWIM </p>
+								</div>
+								<div class="col-xs-12 nopad margin_top_20">
+									<p class="menu_left_title_bold accessories">ACCESSORIES</p>
+									<div class="hidden_divs subcat_accessories">
+										<div class="row no-margin">
+											<div class="col-xs-12 nopad margin_top_30">
+												<p class="menu_left_title_bold accessories">FILTERS</p>
+											</div>
+											<div class="col-xs-12 nopad">
+												<div class="row no-margin">
+													<div class="col-xs-12 nopad margin_top_20">
+														<p class="menu_left_title_normal">SIZE</p>
+													</div>
+													<div class="col-xs-12 nopad">
+														<div class="row no-margin">
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">XS</span>
+																	<input id="Radio6" name="Radios" type="radio" value="Option 6">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>	
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">S</span>
+																	<input id="Radio7" name="Radios" type="radio" value="Option 7">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">M</span>
+																	<input id="Radio8" name="Radios" type="radio" value="Option 8">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">L</span>
+																	<input id="Radio9" name="Radios" type="radio" value="Option 9">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">XL</span>
+																	<input id="Radio10" name="Radios" type="radio" value="Option 10">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>
+														</div>	
+													</div>
+												</div>
+											</div>
+											<div class="col-xs-12 nopad">
+												<div class="row no-margin">
+													<div class="col-xs-12 nopad margin_top_20">
+														<p class="menu_left_title_normal">COLOR</p>
+													</div>
+													<div class="col-xs-12 nopad">
+														<div class="row no-margin">
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">BEIGE</span>
+																	<input id="Radio11" name="Radios" type="radio" value="Option 11">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>	
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">BLACK</span>
+																	<input id="Radio12" name="Radios" type="radio" value="Option 12">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">BLUE</span>
+																	<input id="Radio13" name="Radios" type="radio" value="Option 13">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>
+															<div class="col-xs-12 nopad vm_hidden color_vm_hidden">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">RED</span>
+																	<input id="Radio13" name="Radios" type="radio" value="Option 13">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>
+															<div class="col-xs-12 nopad">
+																<p class="viewmore colorvmmore">+ VIEW MORE</p>
+																<p class="viewmore colorvmless viewless">+ VIEW Less</p>
+															</div>
+														</div>	
+													</div>
+												</div>
+											</div>
+											<div class="col-xs-12 nopad">
+												<div class="row no-margin">
+													<div class="col-xs-12 nopad margin_top_20">
+														<p class="menu_left_title_normal">CHARACTERISTICS</p>
+													</div>
+													<div class="col-xs-12 nopad">
+														<div class="row no-margin">
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">BELT </span>
+																	<input id="Radio11" name="Radios" type="radio" value="Option 11">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>	
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">BLACK</span>
+																	<input id="Radio12" name="Radios" type="radio" value="Option 12">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>
+															<div class="col-xs-12 nopad">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">BLOUSE </span>
+																	<input id="Radio13" name="Radios" type="radio" value="Option 13">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>
+															<div class="col-xs-12 nopad vm_hidden char_vm_hidden">
+																<label class="checkbox_container ckout_cont checkbox_container_cat"><span class="cat_ch_span">BELT</span>
+																	<input id="Radio13" name="Radios" type="radio" value="Option 13">
+																	<span class="checkmark grey_border_checkmark"></span>
+																</label>
+															</div>
+															<div class="col-xs-12 nopad">
+																<p class="viewmore charvmmore">+ VIEW MORE</p>
+																<p class="viewmore charvless viewless">+ VIEW Less</p>
+															</div>
+														</div>	
+													</div>
+												</div>
+											</div>
+											<div class="col-xs-12 nopad">
+												<div class="row no-margin">
+													<div class="col-xs-12 nopad margin_top_20">
+														<p class="menu_left_title_normal">PRICES</p>
+													</div>
+													<div class="col-xs-12 nopad">
+														<div class="row no-margin">
+															<div class="col-xs-9 nopad slider_btw_values">
+																<span id="mnop_123" class="low">0$</span>
+																<span id="qrst_456" class="high">$500</span>
+																<input id="budgetslider_small" class="budgetslider" data-value="price" type="text"/>
+															</div>
+														</div>	
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+                            </div>
+                        </div>
+                        <!-- /.container-fluid -->
+                    </nav>
+					</div>
+                </div>
+            </div>
+        </section>
+        <section class="container-fluid">
+            <div class="col-xs-12 nopad margin_top_80">
+                <img class="fotter_circle_img" src="images/circle_black_big.png" alt="circle_black_big" />
+            </div>
+        </section>
+        <!-- CATEGORIES PAGE END  -->
+        <!-- =========================================================================--> 
+
+        <!-- FOOTER START -->
+        <section class="footer container-fluid">
+            <div class="row no-margin">
+                <div class="footer_container col-xs-12 nopad">
+                    <div class="row no-margin">
+                        <div class="col-sm-7 col-xs-12 nopad">
+                            <div class="row no-margin">
+                                <div class="col-xs-12 nopad">
+                                    <ul class="footer_list">
+                                        <li class="title_footer_list"><a href="#">CUSTOMER CARE</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-sm-4 col-xs-6 nopad">
+                                    <ul class="footer_list">
+                                        <li><a href="#">CONTACT US<br/>+961 70 663 197</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-sm-4 col-xs-6 nopad">
+                                    <ul class="footer_list">
+                                        <li><a href="#">PAYMENT</a></li>
+                                        <li><a href="#">SHIPMENT</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-sm-4 col-xs-6 nopad">
+                                    <ul class="footer_list">
+                                        <li><a href="#">DELIVERY</a></li>
+                                        <li><a href="#">EXCHANGE<br/>& REFUND</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-5 col-xs-12 nopad txt_align_right">
+                            <div class="row no-margin">
+                                <div class="col-xs-12 nopad">
+                                    <div class="row no-margin">
+                                        <div class="col-xs-12 nopad">
+                                            <a href="#" class="big_footer_wt">FOLLOW US</a>
+                                        </div>
+                                        <div class="col-xs-12 nopad">
+                                            <ul class="social_links_list_container">
+                                                <li><a href="#"><i class="fab fa-instagram fa-3x fab_social"></i></i></a></li>
+                                                <li><a href="#"><i class="fab fa-facebook-square fa-3x fab_social"></i></a></li>
+                                                <li><a href="#"><i class="fab fa-twitter-square fa-3x fab_social"></i></a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- FOOTER END -->
+        <!-- =========================================================================-->
+        <script type="text/javascript" src="js/jquery.min.js"></script>
+        <script type="text/javascript" src="js/bootstrap.min.js"></script>
+		<script type="text/javascript" src="js/swiper.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-slider/6.1.3/bootstrap-slider.js"></script>
+        <script type="text/javascript" src="js/stitched.js"></script>
+        <script type="text/javascript" src="js/categories.js"></script>
+		<script>
+var x, i, j, selElmnt, a, b, c;
+/*look for any elements with the class "custom-select":*/
+x = document.getElementsByClassName("custom-select");
+for (i = 0; i < x.length; i++) {
+  selElmnt = x[i].getElementsByTagName("select")[0];
+  /*for each element, create a new DIV that will act as the selected item:*/
+  a = document.createElement("DIV");
+  a.setAttribute("class", "select-selected");
+  a.innerHTML = selElmnt.options[selElmnt.selectedIndex].innerHTML;
+  x[i].appendChild(a);
+  /*for each element, create a new DIV that will contain the option list:*/
+  b = document.createElement("DIV");
+  b.setAttribute("class", "select-items select-hide");
+  for (j = 1; j < selElmnt.length; j++) {
+    /*for each option in the original select element,
+    create a new DIV that will act as an option item:*/
+    c = document.createElement("DIV");
+    c.innerHTML = selElmnt.options[j].innerHTML;
+    c.addEventListener("click", function(e) {
+        /*when an item is clicked, update the original select box,
+        and the selected item:*/
+        var y, i, k, s, h;
+        s = this.parentNode.parentNode.getElementsByTagName("select")[0];
+        h = this.parentNode.previousSibling;
+        for (i = 0; i < s.length; i++) {
+          if (s.options[i].innerHTML == this.innerHTML) {
+            s.selectedIndex = i;
+            h.innerHTML = this.innerHTML;
+            y = this.parentNode.getElementsByClassName("same-as-selected");
+            for (k = 0; k < y.length; k++) {
+              y[k].removeAttribute("class");
+            }
+            this.setAttribute("class", "same-as-selected");
+            break;
+          }
+        }
+        h.click();
+    });
+    b.appendChild(c);
+  }
+  x[i].appendChild(b);
+  a.addEventListener("click", function(e) {
+      /*when the select box is clicked, close any other select boxes,
+      and open/close the current select box:*/
+      e.stopPropagation();
+      closeAllSelect(this);
+      this.nextSibling.classList.toggle("select-hide");
+      this.classList.toggle("select-arrow-active");
+    });
+}
+function closeAllSelect(elmnt) {
+  /*a function that will close all select boxes in the document,
+  except the current select box:*/
+  var x, y, i, arrNo = [];
+  x = document.getElementsByClassName("select-items");
+  y = document.getElementsByClassName("select-selected");
+  for (i = 0; i < y.length; i++) {
+    if (elmnt == y[i]) {
+      arrNo.push(i)
+    } else {
+      y[i].classList.remove("select-arrow-active");
+    }
+  }
+  for (i = 0; i < x.length; i++) {
+    if (arrNo.indexOf(i)) {
+      x[i].classList.add("select-hide");
+    }
+  }
+}
+/*if the user clicks anywhere outside the select box,
+then close all select boxes:*/
+document.addEventListener("click", closeAllSelect);
+</script>
+    </body>
+</html>

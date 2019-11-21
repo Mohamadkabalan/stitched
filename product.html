@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>PRODUCT</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale = 1.0, maximum-scale=1.0, user-scalable=no" />
+        <link type="image/vnd.microsoft.icon" href="images/stitched_icon.ico" rel="stitched icon">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.min.css">
+        <link rel="stylesheet" href="css/swiper.min.css">
+        <link rel="stylesheet" href="css/stitched.css">
+        <link rel="stylesheet" href="css/product.css">
+
+        <!--[if lte IE 8]>
+        <style type="text/css" media="all">
+        @import url("css/compiled/ie8.css?o6qu32");
+        </style>
+        <![endif]-->
+
+        <!--[if lte IE 7]>
+        <style type="text/css" media="all">
+        @import url("css/compiled/ie7.css?o6qu32");
+        </style>
+        <![endif]-->
+
+        <!--[if lte IE 6]>
+        <style type="text/css" media="all">
+        @import url("css/compiled/ie6.css?o6qu32");
+        </style>
+        <![endif]-->
+
+    </head>
+    <body scroll="no">
+        <section class="header container-fluid">
+            <!-- FIRST MENU START -->
+            <div class="first_menu">
+                <div class="row no-margin">
+                    <div class="hearder-container col-lg-4 col-md-3 col-sm-4 col-xs-5 xxs_width nopad">
+                        <div class="logo-wrap"><a title="stitched_logo" href="index.html"><img src="images/stitched_logo.png" alt="stitched_logo" /></a></div>
+                    </div>
+                    <div class="search-container col-md-4 col-sm-8 col-xs-7 nopad xxs_width product_list">
+                        <div class="row no-margin">
+                            <div class="product_search_container col-xs-3 nopad">
+                                <p>SEARCH</p>
+                            </div>
+                            <div class="lookingFor_container col-xs-9 nopad">
+                                <div class="row no-margin">
+                                    <div class="col-md-12 col-sm-10 col-xs-11 nopad">
+                                        <input type="text" id="replacable_text">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="login_container col-lg-4 col-md-5 col-xs-12 nopad">
+                        <ul class="login_menu_list">
+                            <li class="favorites_list_element"><a href="#"><img src="images/heart.png" alt="favorites_logo" /><span>: 0</span></a></li>
+                            <li class="favorites_list_element carts_list_element"><a href="#"><span class="menu_icons"><i class="fas fa-shopping-cart cart_logo"></i></span><span>: 0</span></a>
+                                <div id="cart_absolute_container">
+                                    <div class="col-xs-12 nopad cart_relative_container">
+                                        <div class="row no-margin parent">
+                                            <div class="col-xs-12 nopad cart_content_container">
+                                                <div class="cart_close_but">X</div>
+                                                <div class="row no-margin">
+                                                    <div class="col-xs-12 nopad item_in_cart_container">
+                                                        <div class="row no-margin item_in_cart_row">
+                                                            <div class="col-xs-4 nopad">
+                                                                <img class="product_in_cart_img" src="images/product_cart_thumb.jpg" alt="product_cart_thumb" />
+                                                                <p class="product_in_cart_title">DRESS<p>
+                                                                <p class="product_in_cart_sub_titile">BLACK POINTED<p>
+                                                            </div>
+                                                            <div class="col-xs-4 nopad">
+                                                                <div class="input-group_container centered_input_groupe_container">
+                                                                    <div class="input-group">
+                                                                        <span class="input-group-btn">
+                                                                            <button type="button" class="btn btn-default btn-number special_case" disabled="disabled" data-type="minus" data-field="quant[1]">
+                                                                                <span class="glyphicon glyphicon-chevron-left_cart"></span>
+                                                                            </button>
+                                                                        </span>
+                                                                        <input type="text" name="quant[1]" class="form-control input-number snippet_product font_normal" value="10" min="1" max="1000">
+                                                                        <span class="input-group-btn">
+                                                                            <button type="button" class="btn btn-default btn-number special_case" data-type="plus" data-field="quant[1]">
+                                                                                <span class="glyphicon glyphicon-chevron-right_cart"></span>
+                                                                            </button>
+                                                                        </span>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="col-xs-4 nopad">
+                                                                <p class="product_in_cart_price">75,000 LL<p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-xs-12 nopad item_in_cart_container">
+                                                        <div class="row no-margin item_in_cart_row">
+                                                            <div class="col-xs-4 nopad">
+                                                                <img class="product_in_cart_img" src="images/product_cart_thumb.jpg" alt="product_cart_thumb" />
+                                                                <p class="product_in_cart_title">DRESS<p>
+                                                                <p class="product_in_cart_sub_titile">BLACK POINTED<p>
+                                                            </div>
+                                                            <div class="col-xs-4 nopad">
+                                                                <div class="input-group_container centered_input_groupe_container">
+                                                                    <div class="input-group">
+                                                                        <span class="input-group-btn">
+                                                                            <button type="button" class="btn btn-default btn-number special_case" disabled="disabled" data-type="minus" data-field="quant[1]">
+                                                                                <span class="glyphicon glyphicon-chevron-left_cart"></span>
+                                                                            </button>
+                                                                        </span>
+                                                                        <input type="text" name="quant[1]" class="form-control input-number snippet_product font_normal" value="10" min="1" max="1000">
+                                                                        <span class="input-group-btn">
+                                                                            <button type="button" class="btn btn-default btn-number special_case" data-type="plus" data-field="quant[1]">
+                                                                                <span class="glyphicon glyphicon-chevron-right_cart"></span>
+                                                                            </button>
+                                                                        </span>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="col-xs-4 nopad">
+                                                                <p class="product_in_cart_price">75,000 LL<p>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-xs-12 nopad item_in_cart_checkout_container">
+                                                        <p class="product_in_cart_total_price"><span class="product_in_cart_total_price_t">TOTAL</span><span>=  150,000 LL</span><p>
+                                                    </div>
+                                                    <div class="col-xs-12 nopad item_in_cart_checkout_container">
+                                                        <a href="#" class="vc">VIEW CART</a>
+                                                    </div>
+                                                    <div class="col-xs-12 nopad item_in_cart_checkout_container nob">
+                                                        <a href="#" class="vc">CHECK OUT</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="favorites_list_element"><span><a href="#">Log-in</a></span><span>/</span><span><a href="#">Sign up</a></span></li>
+                            <li class="login_list_element"><span class="active_language"><a href="#">EN</a></span><span class="lang_separator">|</span><span><a href="#">AR</a></span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!-- FIRST MENU END -->
+            <!-- =========================================================================-->
+
+            <!-- SCND MENU START-->
+            <nav class="navbar navbar-default">
+                <div class="container-fluid">
+                    <div class="navbar-header">
+                        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>                        
+                        </button>
+                    </div>
+                    <div class="collapse navbar-collapse" id="myNavbar">
+                        <ul class="scnd_menu_list">
+                            <li><a id="about" href="#">ABOUT</a>
+                                <div id="cont_about" class="mobilemenucontent">
+                                    <p class="about_menu_list_text">Stitched was founded by three ladies, each with a different style, personality 
+                                        and taste. They decided to share their differences and gather them under 
+                                        one roof. However, they had the same vision: A solid commitment to cater 
+                                        high quality, yet affordable & unique pieces.<br/><br/>
+                                        Raised in a small community, they believed Beirut city needed a fashionable 
+                                        twist, a concept store with exclusive pieces. We all know how annoying it is 
+                                        to be seen at the same place with someone else wearing the same outfit! 
+                                        Shopping to women is both therapeutic & pleasurable. This is why “stitched” 
+                                        stitches you back together if you are down, heartbroken, awake on the 
+                                        wrong side of the bed, and most importantly, want to be a head turner. 
+                                        You’ve Been Stitched <br/><br/>
+                                        Founders<br/>
+                                        Tamara Kalaawi<br/>
+                                        Tara Assouad<br/>
+                                        Annouchka Chamassian
+                                    </p>
+                                </div>
+                            </li>
+                            <li><a id="accessories" href="#">ACCESSORIES</a>
+                                <div id="cont_accessories" class="mobilemenucontent">
+                                    <a class="insidetabmobilelink" href="#">ALL ACCESSORIES</a>
+                                    <a class="insidetabmobilelink"  href="#">JEWELRY</a>
+                                    <a class="insidetabmobilelink"  href="#">SUNGLASSES</a>
+                                </div>
+                            </li>
+                            <li><a id="clothing" href="#">CLOTHING</a>
+                                <div id="cont_clothing" class="mobilemenucontent">
+                                    <a class="insidetabmobilelink" href="#">ALL CLOTHING</a>
+                                    <a class="insidetabmobilelink"  href="#">ACTIVE WEAR</a>
+                                    <a class="insidetabmobilelink"  href="#">DENIM</a>
+                                    <a class="insidetabmobilelink"  href="#">DRESSES</a>
+                                    <a class="insidetabmobilelink"  href="#">JACKETS</a>
+                                    <a class="insidetabmobilelink"  href="#">PANTS</a>
+                                    <a class="insidetabmobilelink"  href="#">SHORTS</a>
+                                    <a class="insidetabmobilelink"  href="#">SKIRTS</a>
+                                    <a class="insidetabmobilelink"  href="#">SWIMWEAR</a>
+                                    <a class="insidetabmobilelink"  href="#">SWEATERS</a>
+                                    <a class="insidetabmobilelink"  href="#">TOPS</a>
+                                </div>
+                            </li>
+                            <li><a id="featuredshop" href="#">FEATURED SHOP</a>
+                                <div id="cont_featuredshop" class="mobilemenucontent">
+                                    <a class="insidetabmobilelink" href="#">MEET YOUR MATCH</a>
+                                    <a class="insidetabmobilelink"  href="#">HERE COMES THE BRIDE</a>
+                                    <a class="insidetabmobilelink"  href="#">BE YOUR OWN BOSS</a>
+                                    <a class="insidetabmobilelink"  href="#">VACATION-READY</a>
+                                </div>
+                            </li>
+                            <li><a id="new" href="#">NEW</a>
+                                <div id="cont_new" class="mobilemenucontent">
+                                    <a class="insidetabmobilelink" href="#">ALL CLOTHING</a>
+                                    <a class="insidetabmobilelink"  href="#">ACTIVE WEAR</a>
+                                    <a class="insidetabmobilelink"  href="#">DENIM</a>
+                                    <a class="insidetabmobilelink"  href="#">DRESSES</a>
+                                    <a class="insidetabmobilelink"  href="#">JACKETS</a>
+                                    <a class="insidetabmobilelink"  href="#">PANTS</a>
+                                    <a class="insidetabmobilelink"  href="#">SHORTS</a>
+                                    <a class="insidetabmobilelink"  href="#">SKIRTS</a>
+                                    <a class="insidetabmobilelink"  href="#">SWIMWEAR</a>
+                                    <a class="insidetabmobilelink"  href="#">SWEATERS</a>
+                                    <a class="insidetabmobilelink"  href="#">TOPS</a>
+                                </div>
+                            </li>
+                            <li><a id="sale" href="#">SALE</a>
+                                <div id="cont_sale" class="mobilemenucontent">
+                                    <a class="insidetabmobilelink" href="#">ALL CLOTHING</a>
+                                    <a class="insidetabmobilelink"  href="#">ACTIVE WEAR</a>
+                                    <a class="insidetabmobilelink"  href="#">DENIM</a>
+                                    <a class="insidetabmobilelink"  href="#">DRESSES</a>
+                                    <a class="insidetabmobilelink"  href="#">JACKETS</a>
+                                    <a class="insidetabmobilelink"  href="#">PANTS</a>
+                                    <a class="insidetabmobilelink"  href="#">SHORTS</a>
+                                    <a class="insidetabmobilelink"  href="#">SKIRTS</a>
+                                    <a class="insidetabmobilelink"  href="#">SWIMWEAR</a>
+                                    <a class="insidetabmobilelink"  href="#">SWEATERS</a>
+                                    <a class="insidetabmobilelink"  href="#">TOPS</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+            <!-- SCND MENU END  -->
+            <!-- ========================================================================= -->
+        </section>
+        <!-- PRODUCT PAGE START  -->
+        <section class="product_page_container container-fluid">
+            <div class="row no-margin">
+                <!-- CONTENT MENU START  -->
+                <div class="col-xs-12 nopad">
+                    <div class="row no-margin hidden-xs">
+                        <div class="col-xs-12 nopad black_absolute_menu"> 
+                            <div id="sub_about" class="contentmenu">
+                                <div class="row no-margin">
+                                    <div class="col-md-8 col-sm-10 nopad">
+                                        <div class="about_pad">
+                                            <p class="about_menu_list_text">Stitched was founded by three ladies, each with a different style, personality 
+                                                and taste. They decided to share their differences and gather them under 
+                                                one roof. However, they had the same vision: A solid commitment to cater 
+                                                high quality, yet affordable & unique pieces.<br/><br/>
+                                                Raised in a small community, they believed Beirut city needed a fashionable 
+                                                twist, a concept store with exclusive pieces. We all know how annoying it is 
+                                                to be seen at the same place with someone else wearing the same outfit! 
+                                                Shopping to women is both therapeutic & pleasurable. This is why “stitched” 
+                                                stitches you back together if you are down, heartbroken, awake on the 
+                                                wrong side of the bed, and most importantly, want to be a head turner. 
+                                                You’ve Been Stitched <br/><br/>
+                                                Founders<br/>
+                                                Tamara Kalaawi<br/>
+                                                Tara Assouad<br/>
+                                                Annouchka Chamassian
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="sub_accessories" class="contentmenu">
+                                <div class="row no-margin">
+                                    <div class="col-xs-10 col-xs-push-2">
+                                        <h2 class="menu_list_title">accessories</h2>
+                                        <div class="row">
+                                            <ul class="col-lg-2 col-md-3 col-sm-4 col-xs-6 menu_list_ul">
+                                                <li><a href="#">ALL ACCESSORIES</a></li>
+                                                <li><a href="#">JEWELRY</a></li>
+                                                <li><a href="#">SUNGLASSES</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="sub_clothing" class="contentmenu">
+                                <div class="row no-margin">
+                                    <div class="col-xs-10 col-xs-push-2">
+                                        <h2 class="menu_list_title">clothing</h2>
+                                        <div class="row">
+                                            <ul class="col-lg-2 col-md-3 col-sm-4 col-xs-6 menu_list_ul">
+                                                <li><a href="#">ALL CLOTHING</a></li>
+                                                <li><a href="#">ACTIVE WEAR</a></li>
+                                                <li><a href="#">DENIM</a></li>
+                                                <li><a href="#">DRESSES</a></li>
+                                                <li><a href="#">JACKETS</a></li>
+                                                <li><a href="#">PANTS</a></li>
+                                                <li><a href="#">SHORTS</a></li>
+                                            </ul>
+                                            <ul class="col-lg-2 col-md-3 col-sm-4 col-xs-6 menu_list_ul">
+                                                <li><a href="#">SKIRTS</a></li>
+                                                <li><a href="#">SWIMWEAR</a></li>
+                                                <li><a href="#">SWEATERS</a></li>
+                                                <li><a href="#">TOPS</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="sub_featuredshop" class="contentmenu">
+                                <div class="row no-margin">
+                                    <div class="col-xs-10 col-xs-push-2">
+                                        <h2 class="menu_list_title">featuredshop</h2>
+                                        <div class="row">
+                                            <ul class="col-lg-2 col-md-3 col-sm-4 col-xs-6 menu_list_ul">
+                                                <li><a href="#">MEET YOUR MATCH</a></li>
+                                                <li><a href="#">HERE COMES THE BRIDE</a></li>
+                                                <li><a href="#">BE YOUR OWN BOSS</a></li>
+                                                <li><a href="#">VACATION-READY</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="sub_new" class="contentmenu">
+                                <div class="row no-margin">
+                                    <div class="col-xs-10 col-xs-push-2">
+                                        <h2 class="menu_list_title">new</h2>
+                                        <div class="row">
+                                            <ul class="col-lg-2 col-md-3 col-sm-4 col-xs-6 menu_list_ul">
+                                                <li><a href="#">ALL CLOTHING</a></li>
+                                                <li><a href="#">ACTIVE WEAR</a></li>
+                                                <li><a href="#">DENIM</a></li>
+                                                <li><a href="#">DRESSES</a></li>
+                                                <li><a href="#">JACKETS</a></li>
+                                                <li><a href="#">PANTS</a></li>
+                                                <li><a href="#">SHORTS</a></li>
+                                            </ul>
+                                            <ul class="col-lg-2 col-md-3 col-sm-4 col-xs-6 menu_list_ul">
+                                                <li><a href="#">SKIRTS</a></li>
+                                                <li><a href="#">SWIMWEAR</a></li>
+                                                <li><a href="#">SWEATERS</a></li>
+                                                <li><a href="#">TOPS</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="sub_sale" class="contentmenu">
+                                <div class="row no-margin">
+                                    <div class="col-xs-10 col-xs-push-2">
+                                        <h2 class="menu_list_title">sale</h2>
+                                        <div class="row">
+                                            <ul class="col-lg-2 col-md-3 col-sm-4 col-xs-6 menu_list_ul">
+                                                <li><a href="#">ALL CLOTHING</a></li>
+                                                <li><a href="#">ACTIVE WEAR</a></li>
+                                                <li><a href="#">DENIM</a></li>
+                                                <li><a href="#">DRESSES</a></li>
+                                                <li><a href="#">JACKETS</a></li>
+                                                <li><a href="#">PANTS</a></li>
+                                                <li><a href="#">SHORTS</a></li>
+                                            </ul>
+                                            <ul class="col-lg-2 col-md-3 col-sm-4 col-xs-6 menu_list_ul">
+                                                <li><a href="#">SKIRTS</a></li>
+                                                <li><a href="#">SWIMWEAR</a></li>
+                                                <li><a href="#">SWEATERS</a></li>
+                                                <li><a href="#">TOPS</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- CONTENT MENU END  -->
+                <div class="col-xs-12 nopad">
+                    <div class="row no-margin margin_top_30">
+                        <!-- IMAGE GALLERY START  -->
+                        <div class="col-sm-6 col-xs-12 nopad">
+                            <div class="row no-margin">
+                                <div class="col-xs-12 nopad">
+                                    <div id="jssor_1" style="position:relative;margin:0 auto;top:0px;left:0px;width:960px;height:680px;overflow:hidden;visibility:hidden;background-color:white;">
+                                        <!-- Loading Screen -->
+                                        <div data-u="loading" class="jssorl-009-spin" style="position:absolute;top:0px;left:0px;width:100%;height:100%;text-align:center;background-color:white">
+                                            <img style="margin-top:-19px;position:relative;top:50%;width:38px;height:38px;" src="img/spin.svg" />
+                                        </div>
+                                        <div class="slide_img" data-u="slides" style="cursor:default;position:relative;top:0px;left:190px;width:768px;height:676px;overflow:hidden;border: none;padding:10px;">
+                                            <div>
+                                                <img data-u="image" src="images/product_cart_big.jpg" />
+                                                <img data-u="thumb" src="images/product_cart_thumb.jpg" />
+                                            </div>
+                                            <div>
+                                                <img data-u="image" src="images/product_cart_big.jpg" />
+                                                <img data-u="thumb" src="images/product_cart_thumb.jpg" />
+                                            </div>
+                                            <div>
+                                                <img data-u="image" src="images/product_cart_big.jpg" />
+                                                <img data-u="thumb" src="images/product_cart_thumb.jpg" />
+                                            </div>
+                                            <div>
+                                                <img data-u="image" src="images/product_cart_big.jpg" />
+                                                <img data-u="thumb" src="images/product_cart_thumb.jpg" />
+                                            </div>
+                                            <div>
+                                                <img data-u="image" src="images/product_cart_big.jpg" />
+                                                <img data-u="thumb" src="images/product_cart_thumb.jpg" />
+                                            </div>
+                                        </div>
+                                        <!-- Thumbnail Navigator -->
+                                        <div data-u="thumbnavigator" class="jssort101" style="position:absolute;left:0px;top:0px;width:190px;height:680px;background-color:white;" data-autocenter="2" data-scale-left="0.75">
+                                            <div data-u="slides">
+                                                <div data-u="prototype" class="p" style="width:150px;height:150px;">
+                                                    <div data-u="thumbnailtemplate" class="t"></div>
+                                                    <svg viewbox="0 0 16000 16000" class="cv">
+                                                    <circle class="a" cx="8000" cy="8000" r="3238.1"></circle>
+                                                    <line class="a" x1="6190.5" y1="8000" x2="9809.5" y2="8000"></line>
+                                                    <line class="a" x1="8000" y1="9809.5" x2="8000" y2="6190.5"></line>
+                                                    </svg>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- Arrow Navigator -->
+                                        <div data-u="arrowleft" class="jssora093" style="width:50px;height:50px;top:0px;left:200px;" data-autocenter="2">
+                                            <svg viewbox="0 0 16000 16000" style="position:absolute;top:0;left:0;width:100%;height:100%;background: url('images/left_red_product_carousel.png') no-repeat center center;">
+                                            </svg>
+                                        </div>
+                                        <div data-u="arrowright" class="jssora093" style="width:50px;height:50px;top:0px;right:30px;" data-autocenter="2">
+                                            <svg viewbox="0 0 16000 16000" style="position:absolute;top:0;left:0;width:100%;height:100%;background: url('images/right_red_product_carousel.png') no-repeat center center;">
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6 col-xs-12 product_desc_container">
+                            <div class="row no-margin">
+                                <div class="col-xs-12 nopad">
+                                    <p class="big_black_title">BLACK & WHITE DOTS DRESS</p>
+                                    <p class="smal_black_title">LBP220,000.OO</p>
+                                </div>
+                            </div>
+
+                            <div class="row no-margin">
+                                <div class="col-xs-12 nopad">
+                                    <p class="med_black_title margin_bottom_0">COLORS:</p>
+                                </div>
+                            </div>
+                            <div class="row no-margin">
+                                <div class="col-xs-12 nopad">
+                                    <label class="checkbox_container">
+                                        <input type="checkbox">
+                                        <span class="checkmark black_checkmark"></span>
+                                    </label>
+                                    <label class="checkbox_container">
+                                        <input type="checkbox">
+                                        <span class="checkmark red_checkmark"></span>
+                                    </label>
+                                    <label class="checkbox_container">
+                                        <input type="checkbox">
+                                        <span class="checkmark blue_checkmark"></span>
+                                    </label>
+                                    <label class="checkbox_container">
+                                        <input type="checkbox">
+                                        <span class="checkmark green_checkmark"></span>
+                                    </label>
+                                    <label class="checkbox_container">
+                                        <input type="checkbox">
+                                        <span class="checkmark yellow_checkmark"></span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="row no-margin">
+                                <div class="col-xs-12 nopad">
+                                    <p class="med_black_title margin_bottom_0">SIZE:</p>
+                                </div>
+                            </div>
+                            <div class="row no-margin">
+                                <div class="col-xs-12 nopad">
+                                    <label class="checkbox_container">
+                                        <input id="Radio3" name="Radios" type="radio" value="Option 3">
+                                        <span class="checkmark sizes_checkmark">S</span>
+                                    </label>
+                                    <label class="checkbox_container">
+                                        <input id="Radio4" name="Radios" type="radio" value="Option 4">
+                                        <span class="checkmark sizes_checkmark">M</span>
+                                    </label>
+                                    <label class="checkbox_container">
+                                        <input id="Radio5" name="Radios" type="radio" value="Option 5">
+                                        <span class="checkmark sizes_checkmark">L</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="row no-margin margin_top_30">
+                                <div class="col-xs-12 nopad">
+                                    <div class="input-group_container group_container_product">
+                                        <div class="input-group">
+                                            <span class="input-group-btn">
+                                                <button type="button" class="btn btn-default btn-number special_case special_case_product" disabled="disabled" data-type="minus" data-field="quant[1]">
+                                                    <span class="glyphicon glyphicon-chevron-down"></span>
+                                                </button>
+                                            </span>
+                                            <input type="text" name="quant[1]" class="form-control input-number snippet_product input_snippet_product" value="10" min="1" max="1000">
+                                            <span class="input-group-btn">
+                                                <button type="button" class="btn btn-default btn-number special_case special_case_product" data-type="plus" data-field="quant[1]">
+                                                    <span class="glyphicon glyphicon-chevron-up"></span>
+                                                </button>
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="wishlist_container">
+                                        <a href="#">wishlist</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row no-margin">
+                                <div class="col-xs-12 nopad">
+                                    <div class="add_to_bag_container">
+                                        <a href="#">ADD TO BAG</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+				<div class="col-xs-12 nopad">
+					<h2 class="sim_items_title">SIMILAR ITEMS</h2>
+				</div>
+                <div class="col-xs-12 nopad">
+                    <div class="row no-margin">
+                        <div class="col-xs-12 nopad">
+                            <div class="swiper-container">
+                                <div class="row swiper-wrapper">
+                                    <div class="swiper-slide col-sm-4 col-xs-6">
+                                        <div class="row no-margin">
+                                            <div class="col-xs-12 nopad gray_layer_hover">
+                                                <a href="#"><img class="w_100" src="images/swiper_slide_1.jpg" alt="swiper_slide_1" /></a>
+												<p class="slider_smal_centered_text">white pointed dress<br/>75,000 LL</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide col-sm-4 col-xs-6">
+                                        <div class="row no-margin">
+                                            <div class="col-xs-12 nopad gray_layer_hover">
+                                                <a href="#"><img class="w_100" src="images/swiper_slide_1.jpg" alt="swiper_slide_1" /></a>
+												<p class="slider_smal_centered_text">white pointed dress<br/>75,000 LL</p>
+                                            </div>
+                                        </div>
+                                    </div>
+									<div class="swiper-slide col-sm-4 col-xs-6">
+                                        <div class="row no-margin">
+                                            <div class="col-xs-12 nopad gray_layer_hover">
+                                                <a href="#"><img class="w_100" src="images/swiper_slide_1.jpg" alt="swiper_slide_1" /></a>
+												<p class="slider_smal_centered_text">white pointed dress<br/>75,000 LL</p>
+                                            </div>
+                                        </div>
+                                    </div>
+									<div class="swiper-slide col-sm-4 col-xs-6">
+                                        <div class="row no-margin">
+                                            <div class="col-xs-12 nopad gray_layer_hover">
+                                                <a href="#"><img class="w_100" src="images/swiper_slide_1.jpg" alt="swiper_slide_1" /></a>
+												<p class="slider_smal_centered_text">white pointed dress<br/>75,000 LL</p>
+                                            </div>
+                                        </div>
+                                    </div>
+									<div class="swiper-slide col-sm-4 col-xs-6">
+                                        <div class="row no-margin">
+                                            <div class="col-xs-12 nopad gray_layer_hover">
+                                                <a href="#"><img class="w_100" src="images/swiper_slide_1.jpg" alt="swiper_slide_1" /></a>
+												<p class="slider_smal_centered_text">white pointed dress<br/>75,000 LL</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide col-sm-4 col-xs-6">
+                                        <div class="row no-margin">
+                                            <div class="col-xs-12 nopad gray_layer_hover">
+                                                <a href="#"><img class="w_100" src="images/swiper_slide_1.jpg" alt="swiper_slide_1" /></a>
+												<p class="slider_smal_centered_text">white pointed dress<br/>75,000 LL</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-slide col-sm-4 col-xs-6">
+                                        <div class="row no-margin">
+                                            <div class="col-xs-12 nopad gray_layer_hover">
+                                                <a href="#"><img class="w_100" src="images/swiper_slide_1.jpg" alt="swiper_slide_1" /></a>
+												<p class="slider_smal_centered_text">white pointed dress<br/>75,000 LL</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Add Arrows -->
+                                <div class="swiper-button-next"></div>
+                                <div class="swiper-button-prev"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xs-12 nopad margin_top_80">
+                    <img class="fotter_circle_img" src="images/circle_black_big.png" alt="circle_black_big" />
+                </div>
+            </div>
+        </section>
+        <!-- PRODUCT PAGE END  -->
+        <!-- =========================================================================--> 
+
+        <!-- FOOTER START -->
+        <section class="footer container-fluid">
+            <div class="row no-margin">
+                <div class="footer_container col-xs-12 nopad">
+                    <div class="row no-margin">
+                        <div class="col-sm-7 col-xs-12 nopad">
+                            <div class="row no-margin">
+                                <div class="col-xs-12 nopad">
+                                    <ul class="footer_list">
+                                        <li class="title_footer_list"><a href="#">CUSTOMER CARE</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-sm-4 col-xs-6 nopad">
+                                    <ul class="footer_list">
+                                        <li><a href="#">CONTACT US<br/>+961 70 663 197</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-sm-4 col-xs-6 nopad">
+                                    <ul class="footer_list">
+                                        <li><a href="#">PAYMENT</a></li>
+                                        <li><a href="#">SHIPMENT</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-sm-4 col-xs-6 nopad">
+                                    <ul class="footer_list">
+                                        <li><a href="#">DELIVERY</a></li>
+                                        <li><a href="#">EXCHANGE<br/>& REFUND</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-5 col-xs-12 nopad txt_align_right">
+                            <div class="row no-margin">
+                                <div class="col-xs-12 nopad">
+                                    <div class="row no-margin">
+                                        <div class="col-xs-12 nopad">
+                                            <a href="#" class="big_footer_wt">FOLLOW US</a>
+                                        </div>
+                                        <div class="col-xs-12 nopad">
+                                            <ul class="social_links_list_container">
+                                                <li><a href="#"><i class="fab fa-instagram fa-3x fab_social"></i></i></a></li>
+                                                <li><a href="#"><i class="fab fa-facebook-square fa-3x fab_social"></i></a></li>
+                                                <li><a href="#"><i class="fab fa-twitter-square fa-3x fab_social"></i></a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- FOOTER END -->
+        <!-- =========================================================================-->
+        <script type="text/javascript" src="js/jquery.min.js"></script>
+        <script type="text/javascript" src="js/bootstrap.min.js"></script>
+        <script src="js/jssor.slider-27.5.0.min.js" type="text/javascript"></script>
+        <script src="js/css_browser_selector.js" type="text/javascript"></script>
+        <script type="text/javascript" src="js/swiper.js"></script>
+        <script type="text/javascript" src="js/stitched.js"></script>
+        <script type="text/javascript">
+            jssor_1_slider_init = function () {
+
+                var jssor_1_SlideshowTransitions = [
+                    {$Duration: 1200, $Zoom: 1, $Easing: {$Zoom: $Jease$.$InCubic, $Opacity: $Jease$.$OutQuad}, $Opacity: 2},
+                    {$Duration: 1000, $Zoom: 11, $SlideOut: true, $Easing: {$Zoom: $Jease$.$InExpo, $Opacity: $Jease$.$Linear}, $Opacity: 2},
+                    {$Duration: 1200, $Zoom: 1, $Rotate: 1, $During: {$Zoom: [0.2, 0.8], $Rotate: [0.2, 0.8]}, $Easing: {$Zoom: $Jease$.$Swing, $Opacity: $Jease$.$Linear, $Rotate: $Jease$.$Swing}, $Opacity: 2, $Round: {$Rotate: 0.5}},
+                    {$Duration: 1000, $Zoom: 11, $Rotate: 1, $SlideOut: true, $Easing: {$Zoom: $Jease$.$InQuint, $Opacity: $Jease$.$Linear, $Rotate: $Jease$.$InQuint}, $Opacity: 2, $Round: {$Rotate: 0.8}},
+                    {$Duration: 1200, x: 0.5, $Cols: 2, $Zoom: 1, $Assembly: 2049, $ChessMode: {$Column: 15}, $Easing: {$Left: $Jease$.$InCubic, $Zoom: $Jease$.$InCubic, $Opacity: $Jease$.$Linear}, $Opacity: 2},
+                    {$Duration: 1200, x: 4, $Cols: 2, $Zoom: 11, $SlideOut: true, $Assembly: 2049, $ChessMode: {$Column: 15}, $Easing: {$Left: $Jease$.$InExpo, $Zoom: $Jease$.$InExpo, $Opacity: $Jease$.$Linear}, $Opacity: 2},
+                    {$Duration: 1200, x: 0.6, $Zoom: 1, $Rotate: 1, $During: {$Left: [0.2, 0.8], $Zoom: [0.2, 0.8], $Rotate: [0.2, 0.8]}, $Opacity: 2, $Round: {$Rotate: 0.5}},
+                    {$Duration: 1000, x: -4, $Zoom: 11, $Rotate: 1, $SlideOut: true, $Easing: {$Left: $Jease$.$InQuint, $Zoom: $Jease$.$InQuart, $Opacity: $Jease$.$Linear, $Rotate: $Jease$.$InQuint}, $Opacity: 2, $Round: {$Rotate: 0.8}},
+                    {$Duration: 1200, x: -0.6, $Zoom: 1, $Rotate: 1, $During: {$Left: [0.2, 0.8], $Zoom: [0.2, 0.8], $Rotate: [0.2, 0.8]}, $Opacity: 2, $Round: {$Rotate: 0.5}},
+                    {$Duration: 1000, x: 4, $Zoom: 11, $Rotate: 1, $SlideOut: true, $Easing: {$Left: $Jease$.$InQuint, $Zoom: $Jease$.$InQuart, $Opacity: $Jease$.$Linear, $Rotate: $Jease$.$InQuint}, $Opacity: 2, $Round: {$Rotate: 0.8}},
+                    {$Duration: 1200, x: 0.5, y: 0.3, $Cols: 2, $Zoom: 1, $Rotate: 1, $Assembly: 2049, $ChessMode: {$Column: 15}, $Easing: {$Left: $Jease$.$InCubic, $Top: $Jease$.$InCubic, $Zoom: $Jease$.$InCubic, $Opacity: $Jease$.$OutQuad, $Rotate: $Jease$.$InCubic}, $Opacity: 2, $Round: {$Rotate: 0.7}},
+                    {$Duration: 1000, x: 0.5, y: 0.3, $Cols: 2, $Zoom: 1, $Rotate: 1, $SlideOut: true, $Assembly: 2049, $ChessMode: {$Column: 15}, $Easing: {$Left: $Jease$.$InExpo, $Top: $Jease$.$InExpo, $Zoom: $Jease$.$InExpo, $Opacity: $Jease$.$Linear, $Rotate: $Jease$.$InExpo}, $Opacity: 2, $Round: {$Rotate: 0.7}},
+                    {$Duration: 1200, x: -4, y: 2, $Rows: 2, $Zoom: 11, $Rotate: 1, $Assembly: 2049, $ChessMode: {$Row: 28}, $Easing: {$Left: $Jease$.$InCubic, $Top: $Jease$.$InCubic, $Zoom: $Jease$.$InCubic, $Opacity: $Jease$.$OutQuad, $Rotate: $Jease$.$InCubic}, $Opacity: 2, $Round: {$Rotate: 0.7}},
+                    {$Duration: 1200, x: 1, y: 2, $Cols: 2, $Zoom: 11, $Rotate: 1, $Assembly: 2049, $ChessMode: {$Column: 19}, $Easing: {$Left: $Jease$.$InCubic, $Top: $Jease$.$InCubic, $Zoom: $Jease$.$InCubic, $Opacity: $Jease$.$OutQuad, $Rotate: $Jease$.$InCubic}, $Opacity: 2, $Round: {$Rotate: 0.8}}
+                ];
+
+                var jssor_1_options = {
+                    $AutoPlay: 0,
+                    $SlideshowOptions: {
+                        $Class: $JssorSlideshowRunner$,
+                        $Transitions: jssor_1_SlideshowTransitions,
+                        $TransitionsOrder: 1
+                    },
+                    $ArrowNavigatorOptions: {
+                        $Class: $JssorArrowNavigator$
+                    },
+                    $ThumbnailNavigatorOptions: {
+                        $Class: $JssorThumbnailNavigator$,
+                        $Rows: 1,
+                        $SpacingX: 20,
+                        $SpacingY: 15,
+                        $Orientation: 2,
+                        $Align: 156
+                    }
+                };
+
+                var jssor_1_slider = new $JssorSlider$("jssor_1", jssor_1_options);
+
+                /*#region responsive code begin*/
+
+                var MAX_WIDTH = 960;
+
+                function ScaleSlider() {
+                    var containerElement = jssor_1_slider.$Elmt.parentNode;
+                    var containerWidth = containerElement.clientWidth;
+
+                    if (containerWidth) {
+
+                        var expectedWidth = Math.min(MAX_WIDTH || containerWidth, containerWidth);
+
+                        jssor_1_slider.$ScaleWidth(expectedWidth);
+                    } else {
+                        window.setTimeout(ScaleSlider, 30);
+                    }
+                }
+
+                ScaleSlider();
+
+                $Jssor$.$AddEvent(window, "load", ScaleSlider);
+                $Jssor$.$AddEvent(window, "resize", ScaleSlider);
+                $Jssor$.$AddEvent(window, "orientationchange", ScaleSlider);
+                /*#endregion responsive code end*/
+            };
+        </script>
+        <script type="text/javascript">jssor_1_slider_init();</script>
+    </body>
+</html>
