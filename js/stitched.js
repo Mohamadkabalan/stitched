@@ -40,34 +40,6 @@ $(document).ready(function () {
         }, 50);
     });
 
-    var $window = $(window);
-    function checkWidth() {
-        var windowsize = $window.width();
-        if (windowsize <= 767) {
-            function clickmenu() {
-                $(".scnd_menu_list li a").click(function (event) {
-                    event.preventDefault();
-                    var $thisid = $(this).attr('id');
-                    var $tabid = $('#cont_' + $thisid);
-                    $tabid.toggle();
-                });
-            }
-
-            clickmenu();
-        }
-    }
-    checkWidth();
-    $(window).resize(checkWidth);
-    $(window).bind('resize', function (e)
-    {
-        if (window.RT)
-            clearTimeout(window.RT);
-        window.RT = setTimeout(function ()
-        {
-            this.location.reload(false);
-        }, 200);
-    });
-
     var swiper = new Swiper('.swiper-container', {
         slidesPerView: 1,
         spaceBetween: 0,
@@ -170,3 +142,4 @@ $(".input-number").keydown(function (e) {
                 e.preventDefault();
             }
         });
+		
